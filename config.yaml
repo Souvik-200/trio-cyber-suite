@@ -1,0 +1,9 @@
+# config.example.yaml -> copy to config.yaml and edit
+google_safe_browsing_api_key: "YOUR_API_KEY"   # optional
+virustotal_api_key: "YOUR_API_KEY"                     # optional
+whitelist_domains:
+  - google.com
+  - facebook.com
+  - amazon.com
+  - apple.com
+  - microsoft.com
